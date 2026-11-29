@@ -34,7 +34,7 @@ Visualizations Created:
      9. Funnel Chart - Order Count by State
 
  Open:
-    Open .pbix file in Power BI Desktop.
-    Open .pdf file in any PDF Reader.
+    Open . Assignment 02.pbix file in Power BI .
+    Open .Sales Analysis pdf file in any PDF Reader.
 
 
